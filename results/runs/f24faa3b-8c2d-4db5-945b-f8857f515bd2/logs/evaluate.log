@@ -1,0 +1,126 @@
+[Container] 2026/11/01 16:54:14.164434 Running on CodeBuild On-demand
+[Container] 2026/11/01 16:54:14.164440 Waiting for agent ping
+[Container] 2026/11/01 16:54:15.302401 Waiting for DOWNLOAD_SOURCE
+[Container] 2026/11/01 16:54:15.569395 Phase is DOWNLOAD_SOURCE
+[Container] 2026/11/01 16:54:15.578260 CODEBUILD_SRC_DIR=/codebuild/output/src4117809374/src
+[Container] 2026/11/01 16:54:15.578666 YAML location is /codebuild/output/src4117809374/src/buildspec.yml
+[Container] 2026/11/01 16:54:15.579963 Setting HTTP client timeout to higher timeout for S3 source
+[Container] 2026/11/01 16:54:15.580033 Processing environment variables
+[Container] 2026/11/01 16:54:15.640946 Selecting 'python' runtime version '3.14' based on manual selections...
+[Container] 2026/11/01 16:54:15.641420 Running command echo "Installing Python version 3.14 ..."
+Installing Python version 3.14 ...
+
+[Container] 2026/11/01 16:54:15.648639 Running command pyenv global $PYTHON_314_VERSION
+
+[Container] 2026/11/01 16:54:15.681927 Moving to directory /codebuild/output/src4117809374/src
+[Container] 2026/11/01 16:54:15.681943 Cache is not defined in the buildspec
+[Container] 2026/11/01 16:54:15.712191 Skip cache due to: no paths specified to be cached
+[Container] 2026/11/01 16:54:15.712379 Registering with agent
+[Container] 2026/11/01 16:54:15.739475 Phases found in YAML: 2
+[Container] 2026/11/01 16:54:15.739488  INSTALL: 16 commands
+[Container] 2026/11/01 16:54:15.739491  BUILD: 2 commands
+[Container] 2026/11/01 16:54:15.739675 Phase complete: DOWNLOAD_SOURCE State: SUCCEEDED
+[Container] 2026/11/01 16:54:15.739682 Phase context status code:  Message: 
+[Container] 2026/11/01 16:54:15.820426 Entering phase INSTALL
+[Container] 2026/11/01 16:54:15.848782 Running command mkdir -p "$TF_PLUGIN_CACHE_DIR" /tmp/dl && cd /tmp/dl
+
+[Container] 2026/11/01 16:54:15.852817 Running command curl -sSfLO "https://releases.hashicorp.com/terraform/${TF_VERSION}/terraform_${TF_VERSION}_linux_amd64.zip"
+
+[Container] 2026/11/01 16:54:16.014714 Running command curl -sSfLO "https://releases.hashicorp.com/terraform/${TF_VERSION}/terraform_${TF_VERSION}_SHA256SUMS"
+
+[Container] 2026/11/01 16:54:16.070484 Running command grep "linux_amd64.zip" "terraform_${TF_VERSION}_SHA256SUMS" | sha256sum -c -
+terraform_1.15.8_linux_amd64.zip: OK
+
+[Container] 2026/11/01 16:54:16.100277 Running command unzip -oq "terraform_${TF_VERSION}_linux_amd64.zip" -d /usr/local/bin
+
+[Container] 2026/11/01 16:54:16.812082 Running command curl -sSfLO "https://github.com/aquasecurity/tfsec/releases/download/v${TFSEC_VERSION}/tfsec_${TFSEC_VERSION}_linux_amd64.tar.gz"
+
+[Container] 2026/11/01 16:54:17.120395 Running command curl -sSfLO "https://github.com/aquasecurity/tfsec/releases/download/v${TFSEC_VERSION}/tfsec_${TFSEC_VERSION}_checksums.txt"
+
+[Container] 2026/11/01 16:54:17.323452 Running command grep "linux_amd64.tar.gz" "tfsec_${TFSEC_VERSION}_checksums.txt" | sha256sum -c -
+tfsec_1.28.14_linux_amd64.tar.gz: OK
+
+[Container] 2026/11/01 16:54:17.350954 Running command tar -xzf "tfsec_${TFSEC_VERSION}_linux_amd64.tar.gz" -C /usr/local/bin tfsec
+
+[Container] 2026/11/01 16:54:17.915540 Running command curl -sSfLO "https://github.com/open-policy-agent/opa/releases/download/v${OPA_VERSION}/opa_linux_amd64_static"
+
+[Container] 2026/11/01 16:54:18.269106 Running command curl -sSfLO "https://github.com/open-policy-agent/opa/releases/download/v${OPA_VERSION}/opa_linux_amd64_static.sha256"
+
+[Container] 2026/11/01 16:54:18.498580 Running command sha256sum -c opa_linux_amd64_static.sha256
+opa_linux_amd64_static: OK
+
+[Container] 2026/11/01 16:54:18.536584 Running command install -m 0755 opa_linux_amd64_static /usr/local/bin/opa
+
+[Container] 2026/11/01 16:54:18.558428 Running command cd "$CODEBUILD_SRC_DIR"
+
+[Container] 2026/11/01 16:54:18.561377 Running command pip install -q -r requirements.txt
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+
+[Container] 2026/11/01 16:54:21.212561 Running command if [ "$STEP" = scan ]; then pip install -q "checkov==${CHECKOV_VERSION}"; fi
+
+[Container] 2026/11/01 16:54:21.247321 Phase complete: INSTALL State: SUCCEEDED
+[Container] 2026/11/01 16:54:21.247334 Phase context status code:  Message: 
+[Container] 2026/11/01 16:54:21.279519 Entering phase PRE_BUILD
+[Container] 2026/11/01 16:54:21.280661 Phase complete: PRE_BUILD State: SUCCEEDED
+[Container] 2026/11/01 16:54:21.280674 Phase context status code:  Message: 
+[Container] 2026/11/01 16:54:21.313444 Entering phase BUILD
+[Container] 2026/11/01 16:54:21.314013 Running command echo "STEP=$STEP RUN_ID=$RUN_ID"
+STEP=evaluate RUN_ID=f24faa3b-8c2d-4db5-945b-f8857f515bd2
+
+[Container] 2026/11/01 16:54:21.317208 Running command set -e
+case "$STEP" in
+  generate)
+    # Regenerate from scratch, then require it to match the uploaded corpus byte for byte.
+    mv corpus /tmp/corpus_uploaded
+    make generate
+    diff -r /tmp/corpus_uploaded corpus
+    ;;
+  validate)
+    make validate
+    ;;
+  scan)
+    make test
+    make scan
+    ;;
+  evaluate)
+    make evaluate
+    DEST="s3://${RESULTS_BUCKET}/runs/${RUN_ID}"
+    aws s3 cp results "$DEST/results" --recursive --only-show-errors
+    aws s3 cp corpus/labels.csv "$DEST/corpus/labels.csv" --only-show-errors
+    printf '{"run_id":"%s","source_version":"%s","build_id":"%s","image":"%s"}\n' \
+      "$RUN_ID" "$SOURCE_VERSION" "$CODEBUILD_BUILD_ID" "$CODEBUILD_BUILD_IMAGE" > run_info.json
+    aws s3 cp run_info.json "$DEST/run_info.json" --only-show-errors
+    ;;
+  *)
+    echo "unknown STEP: $STEP"; exit 1
+    ;;
+esac
+
+make: Warning: File 'Makefile' has modification time 1660 s in the future
+python3 scripts/evaluate.py
+RQ insecure identified: checklist=12.9% checkov=59.5% tfsec=31.4% static_union=62.1% opa=44.3%
+make: warning:  Clock skew detected.  Your build may be incomplete.
+
+[Container] 2026/11/01 16:56:13.626455 Phase complete: BUILD State: SUCCEEDED
+[Container] 2026/11/01 16:56:13.626471 Phase context status code:  Message: 
+[Container] 2026/11/01 16:56:13.670151 Entering phase POST_BUILD
+[Container] 2026/11/01 16:56:13.672551 Phase complete: POST_BUILD State: SUCCEEDED
+[Container] 2026/11/01 16:56:13.672561 Phase context status code:  Message: 
+[Container] 2026/11/01 16:56:13.775061 Expanding base directory path: .
+[Container] 2026/11/01 16:56:13.776443 Assembling file list
+[Container] 2026/11/01 16:56:13.776457 Expanding .
+[Container] 2026/11/01 16:56:13.777882 Expanding file paths for base directory .
+[Container] 2026/11/01 16:56:13.777887 Assembling file list
+[Container] 2026/11/01 16:56:13.777889 Expanding **/*
+[Container] 2026/11/01 16:56:13.824352 Found 1880 file(s)
+[Container] 2026/11/01 16:56:13.934870 Set report auto-discover timeout to 5 seconds
+[Container] 2026/11/01 16:56:13.934908 Expanding base directory path:  .
+[Container] 2026/11/01 16:56:13.936465 Assembling file list
+[Container] 2026/11/01 16:56:13.936471 Expanding .
+[Container] 2026/11/01 16:56:13.937753 Expanding file paths for base directory .
+[Container] 2026/11/01 16:56:13.937759 Assembling file list
+[Container] 2026/11/01 16:56:13.937760 Expanding **/*
+[Container] 2026/11/01 16:56:13.944881 No matching auto-discover report paths found
+[Container] 2026/11/01 16:56:13.944901 Report auto-discover file discovery took 0.010032 seconds
+[Container] 2026/11/01 16:56:13.944911 Phase complete: UPLOAD_ARTIFACTS State: SUCCEEDED
+[Container] 2026/11/01 16:56:13.944916 Phase context status code:  Message: 

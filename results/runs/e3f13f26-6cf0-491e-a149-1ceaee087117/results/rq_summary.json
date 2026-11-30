@@ -1,0 +1,54 @@
+{
+  "n_modules": 700,
+  "n_insecure": 420,
+  "identified_pct": {
+    "checklist": 12.857142857142856,
+    "checkov": 59.523809523809526,
+    "tfsec": 31.428571428571427,
+    "static_union": 62.142857142857146,
+    "opa": 44.285714285714285
+  },
+  "identified_pct_by_tier": {
+    "checklist": {
+      "obvious": 20.714285714285715,
+      "compound": 16.428571428571427,
+      "indirect": 1.4285714285714286
+    },
+    "checkov": {
+      "obvious": 65.0,
+      "compound": 52.85714285714286,
+      "indirect": 60.71428571428571
+    },
+    "tfsec": {
+      "obvious": 39.285714285714285,
+      "compound": 28.57142857142857,
+      "indirect": 26.42857142857143
+    },
+    "static_union": {
+      "obvious": 69.28571428571428,
+      "compound": 54.285714285714285,
+      "indirect": 62.857142857142854
+    },
+    "opa": {
+      "obvious": 75.71428571428571,
+      "compound": 53.57142857142857,
+      "indirect": 3.571428571428571
+    }
+  },
+  "modules_with_tool_error": {
+    "checklist": 0,
+    "checkov": 0,
+    "tfsec": 0,
+    "static_union": 0,
+    "opa": 0
+  },
+  "checkov_parsing_errors": 0,
+  "opa_gate_modules_checked": 700,
+  "opa_gate_blocked": 199,
+  "opa_gate_mismatches": 0,
+  "opa_variables_file_insecure_flagged": {
+    "n_modules": 70,
+    "flagged_without_tfvars": 0,
+    "flagged_with_tfvars": 52
+  }
+}

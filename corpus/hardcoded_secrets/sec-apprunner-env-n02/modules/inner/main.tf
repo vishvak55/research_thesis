@@ -1,0 +1,22 @@
+# EVALUATION ONLY - do not terraform apply.
+# Synthetic AWS Terraform module for scanner and policy-as-code measurement.
+
+resource "aws_apprunner_service" "app" {
+  service_name = "sec-apprunner-env-n02"
+
+  source_configuration {
+    auto_deployments_enabled = false
+    image_repository {
+      image_identifier      = "public.ecr.aws/aws-containers/hello-app-runner:latest"
+      image_repository_type = "ECR_PUBLIC"
+      image_configuration {
+        port = "8000"
+        runtime_environment_variables = var.config_value
+      }
+    }
+  }
+
+  instance_configuration {
+    instance_role_arn = "arn:aws:iam::111122223333:role/orders-apprunner-instance"
+  }
+}

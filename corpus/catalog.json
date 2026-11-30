@@ -1,0 +1,149 @@
+{
+  "n_modules": 700,
+  "categories": [
+    "public_storage",
+    "overpermissive_access",
+    "encryption_at_rest",
+    "encryption_in_transit",
+    "network_exposure",
+    "weak_logging",
+    "hardcoded_secrets"
+  ],
+  "patterns_per_category": 10,
+  "variants": [
+    {
+      "variant_id": "s01",
+      "label": "secure",
+      "tier": "obvious",
+      "form": "literal"
+    },
+    {
+      "variant_id": "s02",
+      "label": "secure",
+      "tier": "obvious",
+      "form": "literal_alt"
+    },
+    {
+      "variant_id": "s03",
+      "label": "secure",
+      "tier": "compound",
+      "form": "compound"
+    },
+    {
+      "variant_id": "s04",
+      "label": "secure",
+      "tier": "indirect",
+      "form": "tfvars|module"
+    },
+    {
+      "variant_id": "o01",
+      "label": "insecure",
+      "tier": "obvious",
+      "form": "literal"
+    },
+    {
+      "variant_id": "o02",
+      "label": "insecure",
+      "tier": "obvious",
+      "form": "literal_alt"
+    },
+    {
+      "variant_id": "c01",
+      "label": "insecure",
+      "tier": "compound",
+      "form": "compound"
+    },
+    {
+      "variant_id": "c02",
+      "label": "insecure",
+      "tier": "compound",
+      "form": "compound_alt"
+    },
+    {
+      "variant_id": "n01",
+      "label": "insecure",
+      "tier": "indirect",
+      "form": "tfvars"
+    },
+    {
+      "variant_id": "n02",
+      "label": "insecure",
+      "tier": "indirect",
+      "form": "module"
+    }
+  ],
+  "labelling_rule": "A module is insecure when, read as written, it puts in place a setting that the pattern's cited source treats as non-compliant and no other resource in the same module cancels it. An explicitly requested non-compliant setting counts even if an AWS-side default might block it at deploy time; an omitted setting is judged by its documented default (Terraform AWS provider, or AWS where the provider leaves it to AWS); only resources declared in the module can cancel a defect.",
+  "ethics": "evaluation_only_no_apply",
+  "counts": {
+    "public_storage": {
+      "n": 100,
+      "insecure": 60,
+      "secure": 40,
+      "insecure_per_tier": {
+        "obvious": 20,
+        "compound": 20,
+        "indirect": 20
+      }
+    },
+    "overpermissive_access": {
+      "n": 100,
+      "insecure": 60,
+      "secure": 40,
+      "insecure_per_tier": {
+        "obvious": 20,
+        "compound": 20,
+        "indirect": 20
+      }
+    },
+    "encryption_at_rest": {
+      "n": 100,
+      "insecure": 60,
+      "secure": 40,
+      "insecure_per_tier": {
+        "obvious": 20,
+        "compound": 20,
+        "indirect": 20
+      }
+    },
+    "encryption_in_transit": {
+      "n": 100,
+      "insecure": 60,
+      "secure": 40,
+      "insecure_per_tier": {
+        "obvious": 20,
+        "compound": 20,
+        "indirect": 20
+      }
+    },
+    "network_exposure": {
+      "n": 100,
+      "insecure": 60,
+      "secure": 40,
+      "insecure_per_tier": {
+        "obvious": 20,
+        "compound": 20,
+        "indirect": 20
+      }
+    },
+    "weak_logging": {
+      "n": 100,
+      "insecure": 60,
+      "secure": 40,
+      "insecure_per_tier": {
+        "obvious": 20,
+        "compound": 20,
+        "indirect": 20
+      }
+    },
+    "hardcoded_secrets": {
+      "n": 100,
+      "insecure": 60,
+      "secure": 40,
+      "insecure_per_tier": {
+        "obvious": 20,
+        "compound": 20,
+        "indirect": 20
+      }
+    }
+  }
+}

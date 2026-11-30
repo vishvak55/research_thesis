@@ -1,0 +1,37 @@
+{
+  "execution_id": "e3f13f26-6cf0-491e-a149-1ceaee087117",
+  "builds": [
+    {
+      "step": "Evaluate",
+      "build_id": "tf-scanner-bench:123324dd-afb5-45bd-9e40-9fa908afee8b",
+      "status": "SUCCEEDED",
+      "timeout_minutes": 45,
+      "start": "2026-11-01T22:06:47.025000+05:30",
+      "end": "2026-11-01T22:09:15.985000+05:30"
+    },
+    {
+      "step": "Scan",
+      "build_id": "tf-scanner-bench:8a9f30e4-1193-46fd-975c-3422307a97df",
+      "status": "SUCCEEDED",
+      "timeout_minutes": 45,
+      "start": "2026-11-01T21:48:51.335000+05:30",
+      "end": "2026-11-01T22:06:23.014000+05:30"
+    },
+    {
+      "step": "Validate",
+      "build_id": "tf-scanner-bench:9072173f-48a8-4658-bceb-88213eceef6c",
+      "status": "SUCCEEDED",
+      "timeout_minutes": 45,
+      "start": "2026-11-01T21:41:39.664000+05:30",
+      "end": "2026-11-01T21:48:28.386000+05:30"
+    },
+    {
+      "step": "Generate",
+      "build_id": "tf-scanner-bench:ac8e5cab-ac81-4483-ba52-2c81539b4a1a",
+      "status": "SUCCEEDED",
+      "timeout_minutes": 45,
+      "start": "2026-11-01T21:41:07.209000+05:30",
+      "end": "2026-11-01T21:41:35.538000+05:30"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "python": "3.14.9",
+  "platform": "Linux-4.14.355-287.756.amzn2.x86_64-x86_64-with-glibc2.39",
+  "recorded_at": "2026-11-01T16:56:02.415401+00:00",
+  "scripted_checklist": "checklist-cis-aws-foundations-v7.0.0",
+  "checkov": "3.3.19",
+  "tfsec": "v1.28.14",
+  "opa": "1.4.2",
+  "terraform": "Terraform v1.15.8"
+}

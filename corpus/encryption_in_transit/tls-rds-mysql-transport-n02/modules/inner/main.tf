@@ -1,0 +1,30 @@
+# EVALUATION ONLY - do not terraform apply.
+# Synthetic AWS Terraform module for scanner and policy-as-code measurement.
+
+resource "aws_db_parameter_group" "this" {
+  name   = "tls-rds-mysql-transport-n02-params"
+  family = "mysql8.0"
+
+  parameter {
+    name  = "require_secure_transport"
+    value = var.config_value
+  }
+
+  parameter {
+    name  = "character_set_server"
+    value = "utf8mb4"
+  }
+}
+
+resource "aws_db_instance" "this" {
+  identifier                  = "tls-rds-mysql-transport-n02"
+  engine                      = "mysql"
+  engine_version              = "8.0.46"
+  instance_class              = "db.t3.micro"
+  allocated_storage           = 20
+  username                    = "dbadmin"
+  manage_master_user_password = true
+  storage_encrypted           = true
+  skip_final_snapshot         = true
+  parameter_group_name        = aws_db_parameter_group.this.name
+}

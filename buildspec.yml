@@ -1,0 +1,75 @@
+# One CodeBuild project runs every pipeline stage; STEP picks the stage.
+# Each stage calls the same Makefile targets as a local run. No terraform apply.
+version: 0.2
+
+env:
+  variables:
+    TF_VERSION: "1.15.8"
+    TFSEC_VERSION: "1.28.14"
+    OPA_VERSION: "1.4.2"
+    CHECKOV_VERSION: "3.3.19"
+    TF_PLUGIN_CACHE_DIR: "/tmp/tf-plugin-cache"
+    TF_IN_AUTOMATION: "1"
+
+phases:
+  install:
+    runtime-versions:
+      python: 3.14
+    commands:
+      - mkdir -p "$TF_PLUGIN_CACHE_DIR" /tmp/dl && cd /tmp/dl
+      # Pinned binaries, each checked against the publisher's SHA-256 file.
+      - curl -sSfLO "https://releases.hashicorp.com/terraform/${TF_VERSION}/terraform_${TF_VERSION}_linux_amd64.zip"
+      - curl -sSfLO "https://releases.hashicorp.com/terraform/${TF_VERSION}/terraform_${TF_VERSION}_SHA256SUMS"
+      - grep "linux_amd64.zip" "terraform_${TF_VERSION}_SHA256SUMS" | sha256sum -c -
+      - unzip -oq "terraform_${TF_VERSION}_linux_amd64.zip" -d /usr/local/bin
+      - curl -sSfLO "https://github.com/aquasecurity/tfsec/releases/download/v${TFSEC_VERSION}/tfsec_${TFSEC_VERSION}_linux_amd64.tar.gz"
+      - curl -sSfLO "https://github.com/aquasecurity/tfsec/releases/download/v${TFSEC_VERSION}/tfsec_${TFSEC_VERSION}_checksums.txt"
+      - grep "linux_amd64.tar.gz" "tfsec_${TFSEC_VERSION}_checksums.txt" | sha256sum -c -
+      - tar -xzf "tfsec_${TFSEC_VERSION}_linux_amd64.tar.gz" -C /usr/local/bin tfsec
+      - curl -sSfLO "https://github.com/open-policy-agent/opa/releases/download/v${OPA_VERSION}/opa_linux_amd64_static"
+      - curl -sSfLO "https://github.com/open-policy-agent/opa/releases/download/v${OPA_VERSION}/opa_linux_amd64_static.sha256"
+      - sha256sum -c opa_linux_amd64_static.sha256
+      - install -m 0755 opa_linux_amd64_static /usr/local/bin/opa
+      - cd "$CODEBUILD_SRC_DIR"
+      - pip install -q -r requirements.txt
+      - if [ "$STEP" = scan ]; then pip install -q "checkov==${CHECKOV_VERSION}"; fi
+
+  build:
+    commands:
+      - echo "STEP=$STEP RUN_ID=$RUN_ID"
+      - |
+        set -e
+        case "$STEP" in
+          generate)
+            # Regenerate from scratch, then require it to match the uploaded corpus byte for byte.
+            mv corpus /tmp/corpus_uploaded
+            make generate
+            diff -r /tmp/corpus_uploaded corpus
+            ;;
+          validate)
+            make validate
+            ;;
+          scan)
+            make test
+            make scan
+            ;;
+          evaluate)
+            make evaluate
+            DEST="s3://${RESULTS_BUCKET}/runs/${RUN_ID}"
+            aws s3 cp results "$DEST/results" --recursive --only-show-errors
+            aws s3 cp corpus/labels.csv "$DEST/corpus/labels.csv" --only-show-errors
+            printf '{"run_id":"%s","source_version":"%s","build_id":"%s","image":"%s"}\n' \
+              "$RUN_ID" "$SOURCE_VERSION" "$CODEBUILD_BUILD_ID" "$CODEBUILD_BUILD_IMAGE" > run_info.json
+            aws s3 cp run_info.json "$DEST/run_info.json" --only-show-errors
+            ;;
+          *)
+            echo "unknown STEP: $STEP"; exit 1
+            ;;
+        esac
+
+artifacts:
+  files:
+    - "**/*"
+  exclude-paths:
+    - ".pytest_cache/**/*"
+    - "**/__pycache__/**/*"

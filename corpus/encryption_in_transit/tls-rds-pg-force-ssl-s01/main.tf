@@ -1,0 +1,44 @@
+# EVALUATION ONLY - do not terraform apply.
+# Synthetic AWS Terraform module for scanner and policy-as-code measurement.
+
+terraform {
+  required_version = ">= 1.5.0"
+  required_providers {
+    aws = {
+      source  = "hashicorp/aws"
+      version = "5.100.0"
+    }
+  }
+}
+
+provider "aws" {
+  region = "eu-west-1"
+}
+
+resource "aws_db_parameter_group" "this" {
+  name   = "tls-rds-pg-force-ssl-s01-params"
+  family = "postgres16"
+
+  parameter {
+    name  = "rds.force_ssl"
+    value = "1"
+  }
+
+  parameter {
+    name  = "timezone"
+    value = "UTC"
+  }
+}
+
+resource "aws_db_instance" "this" {
+  identifier                  = "tls-rds-pg-force-ssl-s01"
+  engine                      = "postgres"
+  engine_version              = "16.15"
+  instance_class              = "db.t4g.micro"
+  allocated_storage           = 20
+  username                    = "dbadmin"
+  manage_master_user_password = true
+  storage_encrypted           = true
+  skip_final_snapshot         = true
+  parameter_group_name        = aws_db_parameter_group.this.name
+}

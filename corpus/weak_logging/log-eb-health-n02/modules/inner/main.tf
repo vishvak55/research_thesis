@@ -1,0 +1,42 @@
+# EVALUATION ONLY - do not terraform apply.
+# Synthetic AWS Terraform module for scanner and policy-as-code measurement.
+
+resource "aws_elastic_beanstalk_application" "this" {
+  name = "log-eb-health-n02"
+}
+
+resource "aws_elastic_beanstalk_environment" "this" {
+  name                = "log-eb-health-n02"
+  application         = aws_elastic_beanstalk_application.this.name
+  solution_stack_name = "64bit Amazon Linux 2023 v6.1.0 running Node.js 20"
+
+  setting {
+    namespace = "aws:autoscaling:launchconfiguration"
+    name      = "IamInstanceProfile"
+    value     = "aws-elasticbeanstalk-ec2-role"
+  }
+
+  setting {
+    namespace = "aws:elasticbeanstalk:environment"
+    name      = "ServiceRole"
+    value     = "arn:aws:iam::111122223333:role/aws-elasticbeanstalk-service-role"
+  }
+
+  setting {
+    namespace = "aws:elasticbeanstalk:healthreporting:system"
+    name      = "SystemType"
+    value     = var.config_value
+  }
+
+  setting {
+    namespace = "aws:elasticbeanstalk:cloudwatch:logs"
+    name      = "RetentionInDays"
+    value     = "365"
+  }
+
+  setting {
+    namespace = "aws:elasticbeanstalk:cloudwatch:logs"
+    name      = "StreamLogs"
+    value     = "true"
+  }
+}

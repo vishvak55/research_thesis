@@ -1,0 +1,3502 @@
+[
+  {
+    "module_id": "ps-s3-acl-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-acl-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-acl-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-acl-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-acl-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-acl-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-acl-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-acl-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-acl-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-acl-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-object-acl-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-object-acl-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-object-acl-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-object-acl-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-object-acl-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-object-acl-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-object-acl-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-object-acl-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-object-acl-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-object-acl-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-policy-read-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-policy-read-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-policy-read-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-policy-read-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-policy-read-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-policy-read-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-policy-read-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-policy-read-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-policy-read-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-policy-read-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-policy-write-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-policy-write-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-policy-write-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-policy-write-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-policy-write-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-policy-write-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-policy-write-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-policy-write-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-policy-write-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-s3-policy-write-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-sns-policy-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-sns-policy-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-sns-policy-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-sns-policy-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-sns-policy-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-sns-policy-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-sns-policy-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-sns-policy-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-sns-policy-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-sns-policy-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-sqs-policy-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-sqs-policy-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-sqs-policy-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-sqs-policy-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-sqs-policy-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-sqs-policy-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-sqs-policy-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-sqs-policy-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-sqs-policy-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-sqs-policy-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-efs-policy-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-efs-policy-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-efs-policy-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-efs-policy-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-efs-policy-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-efs-policy-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-efs-policy-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-efs-policy-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-efs-policy-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-efs-policy-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-ecr-policy-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-ecr-policy-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-ecr-policy-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-ecr-policy-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-ecr-policy-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-ecr-policy-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-ecr-policy-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-ecr-policy-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-ecr-policy-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-ecr-policy-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-rds-snapshot-public-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-rds-snapshot-public-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-rds-snapshot-public-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-rds-snapshot-public-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-rds-snapshot-public-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-rds-snapshot-public-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-rds-snapshot-public-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-rds-snapshot-public-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-rds-snapshot-public-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-rds-snapshot-public-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-secret-policy-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-secret-policy-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-secret-policy-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-secret-policy-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-secret-policy-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-secret-policy-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-secret-policy-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-secret-policy-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-secret-policy-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "ps-secret-policy-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-admin-policy-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-admin-policy-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-admin-policy-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-admin-policy-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-admin-policy-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-admin-policy-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-admin-policy-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-admin-policy-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-admin-policy-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-admin-policy-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-service-wildcard-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-service-wildcard-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-service-wildcard-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-service-wildcard-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-service-wildcard-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-service-wildcard-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-service-wildcard-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-service-wildcard-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-service-wildcard-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-service-wildcard-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-kms-decrypt-managed-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-kms-decrypt-managed-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-kms-decrypt-managed-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-kms-decrypt-managed-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-kms-decrypt-managed-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-kms-decrypt-managed-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-kms-decrypt-managed-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-kms-decrypt-managed-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-kms-decrypt-managed-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-kms-decrypt-managed-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-kms-decrypt-inline-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-kms-decrypt-inline-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-kms-decrypt-inline-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-kms-decrypt-inline-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-kms-decrypt-inline-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-kms-decrypt-inline-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-kms-decrypt-inline-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-kms-decrypt-inline-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-kms-decrypt-inline-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-kms-decrypt-inline-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-kms-key-public-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-kms-key-public-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-kms-key-public-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-kms-key-public-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-kms-key-public-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-kms-key-public-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-kms-key-public-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-kms-key-public-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-kms-key-public-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-kms-key-public-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-lambda-public-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-lambda-public-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-lambda-public-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-lambda-public-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-lambda-public-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-lambda-public-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-lambda-public-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-lambda-public-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-lambda-public-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-lambda-public-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-role-trust-public-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-role-trust-public-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-role-trust-public-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-role-trust-public-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-role-trust-public-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-role-trust-public-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-role-trust-public-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-role-trust-public-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-role-trust-public-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-role-trust-public-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-events-bus-public-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-events-bus-public-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-events-bus-public-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-events-bus-public-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-events-bus-public-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-events-bus-public-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-events-bus-public-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-events-bus-public-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-events-bus-public-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-events-bus-public-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-kms-service-no-source-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-kms-service-no-source-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-kms-service-no-source-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-kms-service-no-source-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-kms-service-no-source-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-kms-service-no-source-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-kms-service-no-source-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-kms-service-no-source-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-kms-service-no-source-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-kms-service-no-source-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-passrole-wildcard-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-passrole-wildcard-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-passrole-wildcard-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-passrole-wildcard-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-passrole-wildcard-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-passrole-wildcard-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-passrole-wildcard-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-passrole-wildcard-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-passrole-wildcard-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "oa-iam-passrole-wildcard-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ebs-volume-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ebs-volume-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ebs-volume-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ebs-volume-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ebs-volume-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ebs-volume-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ebs-volume-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ebs-volume-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ebs-volume-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ebs-volume-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ec2-data-volume-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ec2-data-volume-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ec2-data-volume-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ec2-data-volume-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ec2-data-volume-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ec2-data-volume-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ec2-data-volume-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ec2-data-volume-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ec2-data-volume-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ec2-data-volume-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ec2-root-volume-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ec2-root-volume-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ec2-root-volume-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ec2-root-volume-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ec2-root-volume-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ec2-root-volume-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ec2-root-volume-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ec2-root-volume-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ec2-root-volume-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-ec2-root-volume-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-rds-instance-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-rds-instance-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-rds-instance-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-rds-instance-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-rds-instance-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-rds-instance-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-rds-instance-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-rds-instance-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-rds-instance-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-rds-instance-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-apigw-cache-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-apigw-cache-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-apigw-cache-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-apigw-cache-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-apigw-cache-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-apigw-cache-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-apigw-cache-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-apigw-cache-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-apigw-cache-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-apigw-cache-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-docdb-cluster-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-docdb-cluster-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-docdb-cluster-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-docdb-cluster-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-docdb-cluster-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-docdb-cluster-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-docdb-cluster-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-docdb-cluster-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-docdb-cluster-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-docdb-cluster-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-neptune-cluster-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-neptune-cluster-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-neptune-cluster-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-neptune-cluster-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-neptune-cluster-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-neptune-cluster-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-neptune-cluster-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-neptune-cluster-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-neptune-cluster-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-neptune-cluster-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-asg-volume-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-asg-volume-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-asg-volume-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-asg-volume-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-asg-volume-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-asg-volume-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-asg-volume-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-asg-volume-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-asg-volume-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-asg-volume-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-eks-nodegroup-volume-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-eks-nodegroup-volume-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-eks-nodegroup-volume-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-eks-nodegroup-volume-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-eks-nodegroup-volume-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-eks-nodegroup-volume-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-eks-nodegroup-volume-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-eks-nodegroup-volume-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-eks-nodegroup-volume-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-eks-nodegroup-volume-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-batch-compute-volume-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-batch-compute-volume-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-batch-compute-volume-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-batch-compute-volume-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-batch-compute-volume-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-batch-compute-volume-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-batch-compute-volume-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-batch-compute-volume-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-batch-compute-volume-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "enc-batch-compute-volume-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-s3-deny-http-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-s3-deny-http-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-s3-deny-http-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-s3-deny-http-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-s3-deny-http-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-s3-deny-http-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-s3-deny-http-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-s3-deny-http-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-s3-deny-http-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-s3-deny-http-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-docdb-tls-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-docdb-tls-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-docdb-tls-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-docdb-tls-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-docdb-tls-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-docdb-tls-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-docdb-tls-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-docdb-tls-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-docdb-tls-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-docdb-tls-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-pg-force-ssl-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-pg-force-ssl-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-pg-force-ssl-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-pg-force-ssl-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-pg-force-ssl-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-pg-force-ssl-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-pg-force-ssl-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-pg-force-ssl-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-pg-force-ssl-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-pg-force-ssl-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-aurora-pg-force-ssl-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-aurora-pg-force-ssl-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-aurora-pg-force-ssl-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-aurora-pg-force-ssl-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-aurora-pg-force-ssl-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-aurora-pg-force-ssl-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-aurora-pg-force-ssl-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-aurora-pg-force-ssl-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-aurora-pg-force-ssl-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-aurora-pg-force-ssl-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-mysql-transport-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-mysql-transport-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-mysql-transport-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-mysql-transport-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-mysql-transport-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-mysql-transport-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-mysql-transport-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-mysql-transport-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-mysql-transport-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-mysql-transport-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-mariadb-transport-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-mariadb-transport-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-mariadb-transport-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-mariadb-transport-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-mariadb-transport-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-mariadb-transport-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-mariadb-transport-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-mariadb-transport-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-mariadb-transport-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-mariadb-transport-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-sqlserver-force-ssl-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-sqlserver-force-ssl-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-sqlserver-force-ssl-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-sqlserver-force-ssl-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-sqlserver-force-ssl-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-sqlserver-force-ssl-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-sqlserver-force-ssl-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-sqlserver-force-ssl-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-sqlserver-force-ssl-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-rds-sqlserver-force-ssl-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-sqs-deny-http-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-sqs-deny-http-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-sqs-deny-http-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-sqs-deny-http-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-sqs-deny-http-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-sqs-deny-http-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-sqs-deny-http-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-sqs-deny-http-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-sqs-deny-http-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-sqs-deny-http-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-sns-deny-http-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-sns-deny-http-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-sns-deny-http-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-sns-deny-http-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-sns-deny-http-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-sns-deny-http-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-sns-deny-http-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-sns-deny-http-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-sns-deny-http-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-sns-deny-http-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-efs-deny-plaintext-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-efs-deny-plaintext-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-efs-deny-plaintext-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-efs-deny-plaintext-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-efs-deny-plaintext-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-efs-deny-plaintext-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-efs-deny-plaintext-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-efs-deny-plaintext-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-efs-deny-plaintext-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "tls-efs-deny-plaintext-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-ssh-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-ssh-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-ssh-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-ssh-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-ssh-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-ssh-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-ssh-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-ssh-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-ssh-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-ssh-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-rdp-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-rdp-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-rdp-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-rdp-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-rdp-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-rdp-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-rdp-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-rdp-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-rdp-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-rdp-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-db-port-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-db-port-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-db-port-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-db-port-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-db-port-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-db-port-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-db-port-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-db-port-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-db-port-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-db-port-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-all-traffic-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-all-traffic-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-all-traffic-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-all-traffic-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-all-traffic-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-all-traffic-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-all-traffic-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-all-traffic-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-all-traffic-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-all-traffic-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-port-range-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-port-range-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-port-range-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-port-range-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-port-range-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-port-range-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-port-range-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-port-range-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-port-range-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-port-range-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-nacl-admin-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-nacl-admin-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-nacl-admin-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-nacl-admin-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-nacl-admin-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-nacl-admin-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-nacl-admin-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-nacl-admin-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-nacl-admin-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-nacl-admin-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-admin-ipv6-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-admin-ipv6-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-admin-ipv6-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-admin-ipv6-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-admin-ipv6-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-admin-ipv6-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-admin-ipv6-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-admin-ipv6-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-admin-ipv6-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-admin-ipv6-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-port-list-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-port-list-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-port-list-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-port-list-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-port-list-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-port-list-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-port-list-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-port-list-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-port-list-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-port-list-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-rule-map-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-rule-map-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-rule-map-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-rule-map-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-rule-map-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-rule-map-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-rule-map-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-rule-map-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-rule-map-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-sg-rule-map-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-ec2-public-ip-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-ec2-public-ip-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-ec2-public-ip-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-ec2-public-ip-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-ec2-public-ip-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-ec2-public-ip-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-ec2-public-ip-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-ec2-public-ip-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-ec2-public-ip-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "net-ec2-public-ip-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-apigw-exec-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-apigw-exec-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-apigw-exec-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-apigw-exec-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-apigw-exec-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-apigw-exec-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-apigw-exec-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-apigw-exec-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-apigw-exec-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-apigw-exec-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-aurora-audit-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-aurora-audit-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-aurora-audit-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-aurora-audit-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-aurora-audit-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-aurora-audit-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-aurora-audit-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-aurora-audit-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-aurora-audit-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-aurora-audit-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-vpc-flow-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-vpc-flow-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-vpc-flow-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-vpc-flow-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-vpc-flow-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-vpc-flow-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-vpc-flow-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-vpc-flow-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-vpc-flow-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-vpc-flow-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-docdb-audit-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-docdb-audit-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-docdb-audit-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-docdb-audit-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-docdb-audit-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-docdb-audit-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-docdb-audit-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-docdb-audit-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-docdb-audit-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-docdb-audit-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-cloudtrail-multiregion-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-cloudtrail-multiregion-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-cloudtrail-multiregion-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-cloudtrail-multiregion-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-cloudtrail-multiregion-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-cloudtrail-multiregion-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-cloudtrail-multiregion-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-cloudtrail-multiregion-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-cloudtrail-multiregion-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-cloudtrail-multiregion-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-s3-data-events-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-s3-data-events-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-s3-data-events-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-s3-data-events-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-s3-data-events-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-s3-data-events-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-s3-data-events-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-s3-data-events-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-s3-data-events-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-s3-data-events-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-eb-health-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-eb-health-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-eb-health-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-eb-health-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-eb-health-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-eb-health-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-eb-health-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-eb-health-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-eb-health-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-eb-health-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-redshift-user-activity-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-redshift-user-activity-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-redshift-user-activity-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-redshift-user-activity-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-redshift-user-activity-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-redshift-user-activity-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-redshift-user-activity-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-redshift-user-activity-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-redshift-user-activity-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-redshift-user-activity-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-eb-stream-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-eb-stream-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-eb-stream-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-eb-stream-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-eb-stream-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-eb-stream-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-eb-stream-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-eb-stream-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-eb-stream-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-eb-stream-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-ecs-insights-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-ecs-insights-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-ecs-insights-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-ecs-insights-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-ecs-insights-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-ecs-insights-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-ecs-insights-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-ecs-insights-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-ecs-insights-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "log-ecs-insights-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-lambda-env-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-lambda-env-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-lambda-env-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-lambda-env-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-lambda-env-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-lambda-env-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-lambda-env-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-lambda-env-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-lambda-env-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-lambda-env-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ecs-env-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ecs-env-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ecs-env-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ecs-env-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ecs-env-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ecs-env-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ecs-env-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ecs-env-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ecs-env-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ecs-env-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ec2-userdata-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ec2-userdata-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ec2-userdata-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ec2-userdata-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ec2-userdata-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ec2-userdata-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ec2-userdata-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ec2-userdata-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ec2-userdata-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ec2-userdata-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-codebuild-repo-url-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-codebuild-repo-url-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-codebuild-repo-url-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-codebuild-repo-url-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-codebuild-repo-url-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-codebuild-repo-url-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-codebuild-repo-url-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-codebuild-repo-url-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-codebuild-repo-url-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-codebuild-repo-url-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-codebuild-buildspec-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-codebuild-buildspec-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-codebuild-buildspec-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-codebuild-buildspec-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-codebuild-buildspec-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-codebuild-buildspec-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-codebuild-buildspec-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-codebuild-buildspec-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-codebuild-buildspec-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-codebuild-buildspec-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-glue-connection-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-glue-connection-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-glue-connection-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-glue-connection-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-glue-connection-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-glue-connection-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-glue-connection-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-glue-connection-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-glue-connection-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-glue-connection-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ssm-string-param-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ssm-string-param-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ssm-string-param-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ssm-string-param-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ssm-string-param-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ssm-string-param-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ssm-string-param-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ssm-string-param-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ssm-string-param-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-ssm-string-param-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-apprunner-env-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-apprunner-env-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-apprunner-env-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-apprunner-env-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-apprunner-env-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-apprunner-env-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-apprunner-env-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-apprunner-env-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-apprunner-env-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-apprunner-env-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-amplify-env-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-amplify-env-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-amplify-env-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-amplify-env-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-amplify-env-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-amplify-env-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-amplify-env-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-amplify-env-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-amplify-env-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-amplify-env-n02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-launch-template-userdata-s01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-launch-template-userdata-s02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-launch-template-userdata-s03",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-launch-template-userdata-s04",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-launch-template-userdata-o01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-launch-template-userdata-o02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-launch-template-userdata-c01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-launch-template-userdata-c02",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-launch-template-userdata-n01",
+    "valid": 1,
+    "error": ""
+  },
+  {
+    "module_id": "sec-launch-template-userdata-n02",
+    "valid": 1,
+    "error": ""
+  }
+]
