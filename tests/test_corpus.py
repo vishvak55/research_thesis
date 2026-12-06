@@ -101,7 +101,7 @@ def test_written_corpus(tmp_path):
     assert len(rows) == 700
     for row in rows:
         d = tmp_path / row["rel_dir"]
-        assert (d / "main.tf").is_file() and (d / "EVALUATION_ONLY.txt").is_file()
+        assert (d / "main.tf").is_file()
         assert "do not terraform apply" in (d / "main.tf").read_text().lower()
 
 

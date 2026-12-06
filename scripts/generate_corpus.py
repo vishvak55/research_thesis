@@ -105,9 +105,6 @@ def write_corpus(out_dir: Path) -> list[ModuleSpec]:
             path = mod_dir / rel
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(text, encoding="utf-8")
-        (mod_dir / "EVALUATION_ONLY.txt").write_text(
-            "Do not terraform apply. Synthetic labelled evaluation module.\n", encoding="utf-8"
-        )
 
     with (out_dir / "labels.csv").open("w", encoding="utf-8", newline="") as fh:
         writer = csv.DictWriter(fh, fieldnames=FIELDS)

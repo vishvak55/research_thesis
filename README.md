@@ -9,7 +9,7 @@ This artefact measures how many labelled AWS Terraform misconfigurations four ch
 
 It builds a labelled corpus of 700 Terraform modules (7 misconfiguration categories × 10 patterns × 10 variants: 420 insecure and 280 secure), runs every stage on every module, and scores the verdicts against the labels. The reported results come from three evaluation runs in an AWS pipeline (CodePipeline and CodeBuild); they are included in `results/runs/`.
 
-> **The corpus is deliberately insecure.** Every module is for evaluation only (see `EVALUATION_ONLY.txt` in each module folder). Never run `terraform apply` on a corpus module. The hard-coded-secrets modules contain made-up keys, not real ones.
+> **The corpus is deliberately insecure.** Every module is for evaluation only (see the warning at the top of each `main.tf`). Never run `terraform apply` on a corpus module. The hard-coded-secrets modules contain made-up keys, not real ones.
 
 ## Contents
 
