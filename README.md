@@ -37,7 +37,7 @@ It builds a labelled corpus of 700 Terraform modules (7 misconfiguration categor
 | CPU | 1 core, 64-bit | 2 cores |
 | Memory | 1 GB | 4 GB |
 | Storage | 1.2 GB free | 2 GB free |
-| Network | Internet connection | Broadband connection |
+| Network | 2 Mbps | 10 Mbps |
 | Build machine (AWS) | CodeBuild large compute type: 8 vCPUs, 16 GiB memory, 128 GB disk | The same; the pipeline creates it |
 
 ### Software
